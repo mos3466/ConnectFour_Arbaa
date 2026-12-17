@@ -71,4 +71,4 @@ class Handler(SimpleHTTPRequestHandler):
 if __name__ == "__main__":
     web = Path(__file__).parent / "web"
     print("Open http://localhost:8000")
-    ThreadingHTTPServer(("127.0.0.1", 8000), partial(Handler, directory=str(web))).serve_forever()
+    ThreadingHTTPServer(("0.0.0.0", int(os.environ.get("PORT", 8000))), partial(Handler, directory=str(web))).serve_forever()
