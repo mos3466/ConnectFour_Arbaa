@@ -1,5 +1,5 @@
 """Web server for the existing game logic. Run: python server.py"""
-import json, time
+import json, os, time
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from functools import partial
 from pathlib import Path
