@@ -134,7 +134,7 @@ $('pause').onclick = () => {
   $('pause').textContent = paused ? 'كمّل' : 'وقّف لحظة';
   if (!busy) { render(); schedule(); }
 };
-const words = ['ذكي؟', 'عنيد؟', 'سريع؟', 'محظوظ؟'];
+const words = ['صبر؟', 'ذكاء؟', 'تخطيط؟', 'تركيز؟'];
 let w = 0;
 setInterval(() => { const n = $('word').cloneNode(); n.textContent = words[++w % words.length]; $('word').replaceWith(n); }, 2600);
 document.querySelector('.band div').textContent = 'أربعة على خط ● فكّر قبل ترمي ● انتبه للقطر ● '.repeat(8);
